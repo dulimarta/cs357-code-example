@@ -1,0 +1,13 @@
+<resources>
+    <string name="select_country">Pilih Negara</string>
+    <string name="total_revenue">Jumlah Penghasilan</string>
+    <string name="switch_locale">Ganti</string>
+    <string name="usa">Amerika Serikat</string>
+    <string name="idn">Indonesia</string>
+    <string name="nld">Belanda</string>
+    <string name="isr">Israel</string>
+    <plurals name="month_count">
+        <item quantity="one">%1$d bulan</item>
+        <item quantity="other">%1$d bulan</item>
+    </plurals>
+</resources>

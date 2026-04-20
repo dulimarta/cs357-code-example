@@ -1,0 +1,13 @@
+<resources>
+    <string name="select_country">Select Country</string>
+    <string name="total_revenue">Total Revenue</string>
+    <string name="switch_locale">Change</string>
+    <string name="usa">United States</string>
+    <string name="idn">Indonesia</string>
+    <string name="nld">Netherlands</string>
+    <string name="isr">Israel</string>
+    <plurals name="month_count">
+        <item quantity="one">%1$d month</item>
+        <item quantity="other">%1$d months</item>
+    </plurals>
+</resources>

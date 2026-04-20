@@ -1,0 +1,15 @@
+<resources>
+    <string name="select_country">בחר מדינה</string>
+    <string name="total_revenue">סך ההכנסות</string>
+    <string name="switch_locale">לְשַׁנוֹת</string>
+    <string name="usa">אַרצוֹת הַבְּרִית</string>
+    <string name="idn">אִינדוֹנֵזִיָה</string>
+    <string name="nld">הוֹלַנד</string>
+    <string name="isr">יִשְׂרָאֵל</string>
+    <plurals name="month_count">
+        <item quantity="one">%1$d חודש אחד</item>
+        <item quantity="two">%1$d חודשיים</item>
+        <item quantity="many"> %1$d חודשים</item>
+        <item quantity="other">%1$d חודשים</item>
+    </plurals>
+</resources>

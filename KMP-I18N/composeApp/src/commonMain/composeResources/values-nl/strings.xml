@@ -1,0 +1,13 @@
+<resources>
+    <string name="select_country">Selecteer Land</string>
+    <string name="total_revenue">Totale Omzet</string>
+    <string name="switch_locale">Verander</string>
+    <string name="usa">Verenigde Staten</string>
+    <string name="idn">Indonesië</string>
+    <string name="nld">Nederland</string>
+    <string name="isr">Israël</string>
+    <plurals name="month_count">
+        <item quantity="one">%1$d maand</item>
+        <item quantity="other">%1$d maanden</item>
+    </plurals>
+</resources>
