@@ -1,4 +1,4 @@
-*/.idea
+**/.idea/*
 **/GoogleService-Info.plist
 **/google-services.json
 **/xcuserdata/dulimarh*
@@ -13,3 +13,5 @@ ios-navigation-data/ios-navigation-data.xcodeproj/xcuserdata/dulimarh.xcuserdata
 /ios-swiftui-navigation-stack/ios-swiftui-navigation-stack.xcodeproj/xcuserdata
 /ios-swiftui-navigation-stack/ios-swiftui-navigation-stack.xcodeproj/project.xcworkspace/xcuserdata
 *.plist
+**/.kotlin/errors/*
+

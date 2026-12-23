@@ -27,6 +27,7 @@ class MyViewModel : ViewModel() {
     val myDB = Firebase.firestore
     lateinit var registration: ListenerRegistration
     val memberCollection = myDB.collection("members")
+
     override fun onCleared() {
         super.onCleared()
         this.registration.remove()

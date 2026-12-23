@@ -70,8 +70,8 @@ dependencies {
     implementation("com.google.accompanist:accompanist-permissions:0.37.3")
     // For interop APIs with Material 2
     // implementation("androidx.glance:glance-material:1.1.1")
-//    testImplementation(libs.junit)
-//    androidTestImplementation(libs.androidx.junit)
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.junit)
 //    androidTestImplementation(libs.androidx.espresso.core)
 //    androidTestImplementation(platform(libs.androidx.compose.bom))
 //    androidTestImplementation(libs.androidx.compose.ui.test.junit4)
