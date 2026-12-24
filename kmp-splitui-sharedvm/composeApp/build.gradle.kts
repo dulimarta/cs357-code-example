@@ -6,11 +6,12 @@ plugins {
 }
 
 kotlin {
-    android {
+    androidLibrary {
         namespace = "edu.gvsu.cis.kmp_splitui_sharedvm.shared"
         compileSdk { version = release(37) }
         compilerOptions {
         }
+        androidResources.enable = true
     }
 
     sourceSets {
@@ -23,4 +24,8 @@ kotlin {
             implementation(libs.kotlin.test)
         }
     }
+}
+
+dependencies {
+    androidRuntimeClasspath(libs.compose.ui.tooling.preview)
 }

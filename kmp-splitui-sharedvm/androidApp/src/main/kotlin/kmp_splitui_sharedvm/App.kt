@@ -1,4 +1,4 @@
-package kmp_splitui_sharedvm
+package edu.gvsu.cis.kmp_splitui_sharedvm
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement

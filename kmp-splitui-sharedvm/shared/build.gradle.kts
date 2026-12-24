@@ -6,14 +6,10 @@ plugins {
 }
 
 kotlin {
-    android {
+    androidLibrary {
         namespace = "edu.gvsu.cis.kmp_splitui_sharedvm.shared"
         compileSdk = libs.versions.android.compileSdk.get().toInt()
         minSdk = libs.versions.android.minSdk.get().toInt()
-        compilerOptions {
-//            sourceCompatibility = JavaVersion.VERSION_11
-//            targetCompatibility = JavaVersion.VERSION_11
-        }
     }
 
     listOf(
@@ -26,7 +22,7 @@ kotlin {
             isStatic = true
         }
     }
-    
+
     sourceSets {
         commonMain.dependencies {
             // put your Multiplatform dependencies here

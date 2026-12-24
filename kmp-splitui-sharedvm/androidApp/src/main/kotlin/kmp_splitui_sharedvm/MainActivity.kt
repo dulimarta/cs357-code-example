@@ -1,4 +1,4 @@
-package kmp_splitui_sharedvm
+package edu.gvsu.cis.kmp_splitui_sharedvm
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
