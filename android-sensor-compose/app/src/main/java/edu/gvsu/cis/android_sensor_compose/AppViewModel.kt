@@ -21,6 +21,7 @@ class AppViewModel(val app: Application): AndroidViewModel(app) {
         override fun onAccuracyChanged(p0: Sensor?, p1: Int) {
         }
 
+        @kotlinx.coroutines.FlowPreview
         override fun onSensorChanged(ev: SensorEvent?) {
             println(ev?.values)
             if (ev != null) {
@@ -32,7 +33,10 @@ class AppViewModel(val app: Application): AndroidViewModel(app) {
 
     }
 
+    @kotlinx.coroutines.FlowPreview
     private val _gravity = MutableStateFlow<GravitySensorData>(GravitySensorData())
+
+    @kotlinx.coroutines.FlowPreview
     val gravity = _gravity.asStateFlow()
         .sample(100)
     init {

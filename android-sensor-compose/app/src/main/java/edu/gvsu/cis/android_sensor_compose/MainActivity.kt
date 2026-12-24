@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import edu.gvsu.cis.android_sensor_compose.ui.theme.AndroidsensorcomposeTheme
 
+@kotlinx.coroutines.FlowPreview
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -69,8 +70,10 @@ fun Float.withUnit(): AnnotatedString {
     }
 }
 
+@kotlinx.coroutines.FlowPreview
 @Composable
 fun SensorScreen(modifier: Modifier = Modifier, vm: AppViewModel) {
+
     val gForce by vm.gravity.collectAsState(GravitySensorData())
     var angle by remember { mutableStateOf(0.0) }
     Box(contentAlignment = Alignment.Center) {
