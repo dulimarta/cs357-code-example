@@ -38,14 +38,11 @@ compose-uiToolingPreview = { module = "org.jetbrains.compose.ui:ui-tooling-previ
 #android-firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebase-bom" }
 # Optional, include if using firebase auth
 #android-firebase-auth = { module = "com.google.firebase:firebase-auth" }
-# Optional, include if using firebase analytics
-#android-firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
 gitlive-firebase-firestore = { module = "dev.gitlive:firebase-firestore", version.ref = "gitlive-firebase" }
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
-androidLibrary = { id = "com.android.library", version.ref = "agp" }
-androidBuiltInKotlin = { id = "com.android.built-in-kotlin", version.ref = "agp"}
+androidKmpLibrary = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
 composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
 composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }

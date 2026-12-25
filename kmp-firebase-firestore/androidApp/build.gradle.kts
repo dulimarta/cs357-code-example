@@ -1,7 +1,7 @@
 plugins {
     alias(libs.plugins.androidApplication)
     alias(libs.plugins.composeCompiler)
-    alias(libs.plugins.androidBuiltInKotlin)
+//    alias(libs.plugins.androidBuiltInKotlin)
     alias(libs.plugins.googleServices)
 //    id("org.jetbrains.kotlin.plugin.serialization")
 }
