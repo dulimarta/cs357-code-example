@@ -2,10 +2,9 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     alias(libs.plugins.kotlinMultiplatform)
-    alias(libs.plugins.androidApplication)
+    alias(libs.plugins.androidLibrary)
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
-    alias(libs.plugins.googleServices)
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
@@ -27,11 +26,6 @@ kotlin {
     }
     
     sourceSets {
-        androidMain.dependencies {
-            implementation(libs.compose.uiToolingPreview)
-            implementation(libs.androidx.activity.compose)
-//            implementation(libs.android.firebase.bom)
-        }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
@@ -41,9 +35,8 @@ kotlin {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
-//            implementation("dev.gitlive:firebase-auth:2.4.0")
 //            implementation(libs.android.firebase.auth)
-            implementation("dev.gitlive:firebase-firestore:2.4.0")
+            implementation(libs.gitlive.firebase.firestore)
             implementation("org.jetbrains.compose.material:material-icons-extended:1.7.3")
 
         }
@@ -54,15 +47,11 @@ kotlin {
 }
 
 android {
-    namespace = "edu.gvsu.cis.kmpfirebase"
+    namespace = "edu.gvsu.cis.kmpfirebase.shared"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "edu.gvsu.cis.kmpfirebase"
         minSdk = libs.versions.android.minSdk.get().toInt()
-        targetSdk = libs.versions.android.targetSdk.get().toInt()
-        versionCode = 1
-        versionName = "1.0"
     }
     packaging {
         resources {
