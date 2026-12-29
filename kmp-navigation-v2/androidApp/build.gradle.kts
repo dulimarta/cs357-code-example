@@ -1,10 +1,6 @@
 plugins {
-//    alias(libs.plugins.kotlinMultiplatform)
     alias(libs.plugins.androidApplication)
-    alias(libs.plugins.androidBuiltInKotlin)
-//    alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
-//    kotlin("plugin.serialization") version "2.3.0"
 }
 
 android {
