@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "VMFactory"
-include ':app'
+include(":app")

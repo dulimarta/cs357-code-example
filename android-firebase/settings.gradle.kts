@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "FirebaseDemo"
-include ':app'
+include(":app")
