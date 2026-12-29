@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "RecycleItem"
-include ':app'
+rootProject.name = "Compose Demo"
+include(":app")

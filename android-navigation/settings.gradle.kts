@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Compose Demo"
-include ':app'
+rootProject.name = "NavigationExample"
+include(":app")

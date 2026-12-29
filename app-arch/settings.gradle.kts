@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "arch-component"
-include ':app'
+include(":app")
