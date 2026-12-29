@@ -9,8 +9,6 @@ import com.google.android.gms.location.LocationListener
 import com.google.android.gms.location.LocationRequest
 import com.google.android.gms.location.LocationServices
 import com.google.android.gms.location.Priority
-import kotlinx.coroutines.CancellableContinuation
-import kotlinx.coroutines.suspendCancellableCoroutine
 import org.koin.java.KoinJavaComponent.getKoin
 import kotlin.coroutines.Continuation
 import kotlin.coroutines.suspendCoroutine
