@@ -14,7 +14,7 @@ import org.koin.compose.viewmodel.koinViewModel
 fun App() {
     MaterialTheme {
         DatabaseDemoScreen(modifier = Modifier.windowInsetsPadding(WindowInsets.displayCutout),
-            viewModel = koinViewModel()
+            viewModel = koinViewModel<AppViewModel>()
         )
     }
 }
